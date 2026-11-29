@@ -189269,6 +189269,21 @@
       "spoiler": false,
       "colorName": "dimgrey",
       "message_id": 1575896061703098594
+    },
+    "12743": {
+      "gameName": "Cyberpunk 2077",
+      "shotUrl": "https://cdn.framedsc.com/images/1795635347.103_Cyberpunk2077_2026-11-07_04-55-12A.png",
+      "height": 1645,
+      "width": 3840,
+      "thumbnailUrl": "https://cdn.framedsc.com/thumbnails/1795635347.103_Cyberpunk2077_2026-11-07_04-55-12A.png",
+      "author": "338760317867655170",
+      "date": "2026-11-29T21:11:09.167860",
+      "score": 22,
+      "ID": 12619,
+      "epochTime": 1795986669,
+      "spoiler": false,
+      "colorName": "rosybrown",
+      "message_id": 1575233559893905439
     }
   }
 }
