@@ -189464,6 +189464,21 @@
       "spoiler": false,
       "colorName": "silver",
       "message_id": 1577126495682298038
+    },
+    "12756": {
+      "gameName": "Grand Theft Auto VI",
+      "shotUrl": "https://cdn.framedsc.com/images/1796215943.251_Grand_Theft_Auto_VI_20261130174031_.png",
+      "height": 2160,
+      "width": 3240,
+      "thumbnailUrl": "https://cdn.framedsc.com/thumbnails/1796215943.251_Grand_Theft_Auto_VI_20261130174031_.png",
+      "author": "112655944256663552",
+      "date": "2026-12-03T21:15:51.603319",
+      "score": 23,
+      "ID": 12632,
+      "epochTime": 1796332551,
+      "spoiler": false,
+      "colorName": "darkgrey",
+      "message_id": 1577668756639842344
     }
   }
 }
