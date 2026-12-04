@@ -189524,6 +189524,21 @@
       "spoiler": false,
       "colorName": "teal",
       "message_id": 1577399955436605512
+    },
+    "12760": {
+      "gameName": "Resonance: A Plague Tale Legacy",
+      "shotUrl": "https://cdn.framedsc.com/images/1796200973.911_Resonance_2026-11-10_00-43-13_162_kopia.png",
+      "height": 3024,
+      "width": 2420,
+      "thumbnailUrl": "https://cdn.framedsc.com/thumbnails/1796200973.911_Resonance_2026-11-10_00-43-13_162_kopia.png",
+      "author": "484375157687844884",
+      "date": "2026-12-04T21:13:53.914312",
+      "score": 22,
+      "ID": 12636,
+      "epochTime": 1796418833,
+      "spoiler": false,
+      "colorName": "darkolivegreen",
+      "message_id": 1577605970677465129
     }
   }
 }
