@@ -189569,6 +189569,21 @@
       "spoiler": false,
       "colorName": "rosybrown",
       "message_id": 1577854189810221156
+    },
+    "12763": {
+      "gameName": "Ghost of Tsushima",
+      "shotUrl": "https://cdn.framedsc.com/images/1796292226.86_GhostOfTsushima_2026-12-02_17-43-59_376.png",
+      "height": 2880,
+      "width": 2880,
+      "thumbnailUrl": "https://cdn.framedsc.com/thumbnails/1796292226.86_GhostOfTsushima_2026-12-02_17-43-59_376.png",
+      "author": "305036516269359104",
+      "date": "2026-12-04T21:17:41.640694",
+      "score": 22,
+      "ID": 12639,
+      "epochTime": 1796419061,
+      "spoiler": false,
+      "colorName": "silver",
+      "message_id": 1577988713286205581
     }
   }
 }
