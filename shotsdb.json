@@ -189554,6 +189554,21 @@
       "spoiler": false,
       "colorName": "gainsboro",
       "message_id": 1577622668440768562
+    },
+    "12762": {
+      "gameName": "Cyberpunk 2077",
+      "shotUrl": "https://cdn.framedsc.com/images/1796260153.964_Cyberpunk2077_2026-11-26_05-05-54_7412.png",
+      "height": 1280,
+      "width": 2560,
+      "thumbnailUrl": "https://cdn.framedsc.com/thumbnails/1796260153.964_Cyberpunk2077_2026-11-26_05-05-54_7412.png",
+      "author": "80738520422944768",
+      "date": "2026-12-04T21:16:46.258210",
+      "score": 23,
+      "ID": 12638,
+      "epochTime": 1796419006,
+      "spoiler": false,
+      "colorName": "rosybrown",
+      "message_id": 1577854189810221156
     }
   }
 }
