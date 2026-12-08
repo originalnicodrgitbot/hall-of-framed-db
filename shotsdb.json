@@ -189929,6 +189929,21 @@
       "spoiler": false,
       "colorName": "skyblue",
       "message_id": 1579235412977655920
+    },
+    "12787": {
+      "gameName": "Bayonetta 2",
+      "shotUrl": "https://cdn.framedsc.com/images/1796664059.221_build_Screenshot_2026.11.28_-_21.40.52.06.png",
+      "height": 1785,
+      "width": 1428,
+      "thumbnailUrl": "https://cdn.framedsc.com/thumbnails/1796664059.221_build_Screenshot_2026.11.28_-_21.40.52.06.png",
+      "author": "440105677667434496",
+      "date": "2026-12-08T21:17:53.724019",
+      "score": 29,
+      "ID": 12663,
+      "epochTime": 1796764673,
+      "spoiler": false,
+      "colorName": "gainsboro",
+      "message_id": 1579548291245408408
     }
   }
 }
