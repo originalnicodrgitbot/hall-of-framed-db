@@ -189959,6 +189959,21 @@
       "spoiler": false,
       "colorName": "silver",
       "message_id": 1579569185368055974
+    },
+    "12789": {
+      "gameName": "Infinity Nikki",
+      "shotUrl": "https://cdn.framedsc.com/images/1796693019.586_2026_12_04_03_12_12_808316.png",
+      "height": 2160,
+      "width": 2880,
+      "thumbnailUrl": "https://cdn.framedsc.com/thumbnails/1796693019.586_2026_12_04_03_12_12_808316.png",
+      "author": "80738520422944768",
+      "date": "2026-12-09T21:14:43.316049",
+      "score": 22,
+      "ID": 12665,
+      "epochTime": 1796850883,
+      "spoiler": false,
+      "colorName": "silver",
+      "message_id": 1579669759820046459
     }
   }
 }
