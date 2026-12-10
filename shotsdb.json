@@ -190094,6 +190094,21 @@
       "spoiler": false,
       "colorName": "silver",
       "message_id": 1579669735606456320
+    },
+    "12798": {
+      "gameName": "Ace Combat 8: Wings of Theve",
+      "shotUrl": "https://cdn.framedsc.com/images/1796829419.823_Black_Aces_2.png",
+      "height": 1646,
+      "width": 3840,
+      "thumbnailUrl": "https://cdn.framedsc.com/thumbnails/1796829419.823_Black_Aces_2.png",
+      "author": "316870100667858944",
+      "date": "2026-12-10T21:19:32.358604",
+      "score": 22,
+      "ID": 12674,
+      "epochTime": 1796937572,
+      "spoiler": false,
+      "colorName": "lightgrey",
+      "message_id": 1580241863879823411
     }
   }
 }
