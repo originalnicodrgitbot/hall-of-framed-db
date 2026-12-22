@@ -190469,6 +190469,21 @@
       "spoiler": false,
       "colorName": "lightcoral",
       "message_id": 1584253469529739430
+    },
+    "12823": {
+      "gameName": "EXODUS",
+      "shotUrl": "https://cdn.framedsc.com/images/1797414321.342_EXODUS_Screenshot_2026-12-16_20-54-43_2_After.png",
+      "height": 1646,
+      "width": 3840,
+      "thumbnailUrl": "https://cdn.framedsc.com/thumbnails/1797414321.342_EXODUS_Screenshot_2026-12-16_20-54-43_2_After.png",
+      "author": "770718209913389096",
+      "date": "2026-12-22T21:08:19.231430",
+      "score": 22,
+      "ID": 12699,
+      "epochTime": 1797973699,
+      "spoiler": false,
+      "colorName": "lightblue",
+      "message_id": 1582695118660575292
     }
   }
 }
