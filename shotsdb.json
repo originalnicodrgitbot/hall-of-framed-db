@@ -190694,6 +190694,21 @@
       "spoiler": false,
       "colorName": "rosybrown",
       "message_id": 1585088800558940190
+    },
+    "12838": {
+      "gameName": "Final Fantasy VII Rebirth",
+      "shotUrl": "https://cdn.framedsc.com/images/1797986408.416_ff7rebirth__2026-10-24_22-59-05_690.png",
+      "height": 1919,
+      "width": 4480,
+      "thumbnailUrl": "https://cdn.framedsc.com/thumbnails/1797986408.416_ff7rebirth__2026-10-24_22-59-05_690.png",
+      "author": "80738520422944768",
+      "date": "2026-12-23T22:21:05.774264",
+      "score": 23,
+      "ID": 12714,
+      "epochTime": 1798064465,
+      "spoiler": false,
+      "colorName": "lightsteelblue",
+      "message_id": 1585094625763266693
     }
   }
 }
