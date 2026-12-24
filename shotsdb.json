@@ -190844,6 +190844,21 @@
       "spoiler": false,
       "colorName": "silver",
       "message_id": 1585305557894701148
+    },
+    "12848": {
+      "gameName": "Death Stranding 2: on the Beach",
+      "shotUrl": "https://cdn.framedsc.com/images/1798059879.513_DS2_2026-12-24_00-06-14_4_copy.png",
+      "height": 3660,
+      "width": 2998,
+      "thumbnailUrl": "https://cdn.framedsc.com/thumbnails/1798059879.513_DS2_2026-12-24_00-06-14_4_copy.png",
+      "author": "797413306032848896",
+      "date": "2026-12-24T21:19:46.825957",
+      "score": 26,
+      "ID": 12724,
+      "epochTime": 1798147186,
+      "spoiler": false,
+      "colorName": "rosybrown",
+      "message_id": 1585402785879556120
     }
   }
 }
