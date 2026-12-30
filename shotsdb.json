@@ -191114,6 +191114,21 @@
       "spoiler": false,
       "colorName": "silver",
       "message_id": 1586797601582489701
+    },
+    "12866": {
+      "gameName": "Horizon Forbidden West",
+      "shotUrl": "https://cdn.framedsc.com/images/1798480757.823_HorizonForbiddenWest_2026-12-19_12-39-52.PNG",
+      "height": 1600,
+      "width": 3562,
+      "thumbnailUrl": "https://cdn.framedsc.com/thumbnails/1798480757.823_HorizonForbiddenWest_2026-12-19_12-39-52.PNG",
+      "author": "310528138067181572",
+      "date": "2026-12-30T21:15:35.057822",
+      "score": 22,
+      "ID": 12742,
+      "epochTime": 1798665335,
+      "spoiler": false,
+      "colorName": "darkgrey",
+      "message_id": 1587168077458444502
     }
   }
 }
