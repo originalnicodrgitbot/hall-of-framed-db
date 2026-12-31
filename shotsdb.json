@@ -191174,6 +191174,21 @@
       "spoiler": false,
       "colorName": "darkgrey",
       "message_id": 1587503988100571298
+    },
+    "12870": {
+      "gameName": "Assassin's Creed Syndicate",
+      "shotUrl": "https://cdn.framedsc.com/images/1798578232.989_ACS_2026-11-08_18-14-23_crrs.png",
+      "height": 1440,
+      "width": 1920,
+      "thumbnailUrl": "https://cdn.framedsc.com/thumbnails/1798578232.989_ACS_2026-11-08_18-14-23_crrs.png",
+      "author": "550752303720824832",
+      "date": "2026-12-31T19:54:43.293442",
+      "score": 22,
+      "ID": 12746,
+      "epochTime": 1798746883,
+      "spoiler": false,
+      "colorName": "lightgrey",
+      "message_id": 1587576917937102961
     }
   }
 }
